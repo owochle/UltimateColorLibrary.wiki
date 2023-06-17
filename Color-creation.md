@@ -22,4 +22,4 @@ class Main {
 ```
 </details>
 
-Or you can use the function `Color.fromString(string, space)` which will parse any supported string color format into a color corresponding to the provided space (if such conversion is possible), see [Supported color formats](https://github.com/MoreOwO/UltimateColorLibrary/wiki/Supported color formats) and [Supported color spaces](https://github.com/MoreOwO/UltimateColorLibrary/wiki/Supported color spaces) for more information.
+Or you can use the function `Color.fromString(string, space)` which will parse any supported string color format into a color corresponding to the provided space (if such conversion is possible), see [Supported color formats](https://github.com/MoreOwO/UltimateColorLibrary/wiki/Supported-color-formats) and [Supported color spaces](https://github.com/MoreOwO/UltimateColorLibrary/wiki/Supported-color-spaces) for more information.
