@@ -2,7 +2,7 @@
 
 ## Installation
 
-The latest version is `0.0.5-alpha-SNAPSHOT`
+The latest version is `0.0.8-alpha-SNAPSHOT`
 
 <details>
 <summary> Gradle Groovy </summary>
@@ -15,7 +15,7 @@ repositories {
 }
 
 dependencies {
-    implementation("app.moreo:ultimate-color-library:CURRENT_VERSION")
+    implementation("app.moreo:ultimate-color-library-core:CURRENT_VERSION")
 }
 ```
 </details>
